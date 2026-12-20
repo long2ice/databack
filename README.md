@@ -1,5 +1,7 @@
 # databack
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/long2ice/databack/blob/main/LICENSE)
+
 `databack` is a tool to back up your data from MySQL/PostgreSQL/SSH etc. to any other storages like S3, SCP etc. Which
 can be run cron job to back up your data automatically, and you can also restore your data from backup files.
 
@@ -69,4 +71,4 @@ The frontend project is [here](https://github.com/long2ice/databack-web).
 
 ## License
 
-This project is licensed under the [Apache-2.0](./LICENSE) License.
+This project is licensed under the [MITNC-1.0](./LICENSE) License.

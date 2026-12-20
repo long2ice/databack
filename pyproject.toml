@@ -3,6 +3,7 @@ name = "databack"
 version = "0.1.0"
 description = "Backup you data from MySQL/PostgreSQL etc. to any other storages"
 authors = ["long2ice <long2ice@gmail.com>"]
+license = "LicenseRef-MITNC-1.0"
 readme = "README.md"
 
 [tool.poetry.dependencies]
